@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "fdd6d55f-a9bd-4095-ad8b-f1fdb9a9ac7a",
+      "email": "taskflow.3447c3bc@example.com",
+      "passwordHash": "$2b$10$s3xdRAyzayVa5KS5Scn0Ke8QtWGvevM/D1YaoNVpB.EZ7SyaMgyhO",
+      "createdAt": "2026-04-28T16:03:27.467Z"
+    },
+    {
+      "id": "8bbb1f0a-b624-47c5-8a61-ddeb14b89989",
+      "email": "kusalasrikanumuri@gmail.com",
+      "passwordHash": "$2b$10$62TNLVrNmeswBRUXqBEqNu8XQpuedHQZ0RUg21t.y6WgtutykVgQO",
+      "createdAt": "2026-04-28T16:09:17.420Z"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "18945bb8-f5bd-4f71-882a-8462906b1787",
+      "userId": "8bbb1f0a-b624-47c5-8a61-ddeb14b89989",
+      "title": "WEB app",
+      "description": "Requirements:\n- Input field for task title\n- Textarea for description\n- \"Add Task\" button\n- Display tasks below\n- Each task shows title and description\n- Ability to delete a task\n\nTech:\n- Use HTML, CSS, and JavaScript only\n- Keep UI simple and clean\n\nOutput:\n- Single file (index.html) with working code",
+      "status": "completed",
+      "createdAt": "2026-04-28T16:14:38.077Z",
+      "updatedAt": "2026-04-28T16:14:42.307Z"
+    }
+  ]
+}
